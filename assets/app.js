@@ -1,7 +1,7 @@
 // ===== Configuración =====
 // Enlace de la app en la App Store. Cambia el número por el "ID de Apple" de la app
 // (App Store Connect → tu app → Información de la app → ID de Apple).
-const APP_STORE_URL = "https://apps.apple.com/app/idXXXXXXXXXX";
+const APP_STORE_URL = "https://apps.apple.com/app/id6840572827";
 const SUPPORT_EMAIL = "titanestudiosorg@gmail.com";
 
 // ===== Idioma =====
